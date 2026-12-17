@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venezuela en Alto — Tres dimensiones y un solo sentimiento</title>
+  <meta name="description" content="Tienda online y vitrina digital de productos artesanales y creativos con identidad venezolana contemporánea: franelas sublimadas, crochet, llaveros 3D, agendas y bisutería." />
+  <meta property="og:title" content="Venezuela en Alto" />
+  <meta property="og:description" content="Tres dimensiones y un solo sentimiento. Productos artesanales y diseño 3D con identidad venezolana." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <style>
+    :root {
+      --beige: #E2D5CA;
+      --beige-light: #FAF6F2;
+      --vinotinto: #6F1D2B;
+      --vinotinto-dark: #4A111B;
+      --dorado: #C59B38;
+      --mist: #C8D1DB;
+      --ink: #2A1E1B;
+      --muted: #6A5752;
+      --line: rgba(111, 29, 43, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background-color: var(--beige);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(226, 213, 202, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--vinotinto);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .brand-mini img { height: 34px; width: auto; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--vinotinto); }
+    .cart-btn {
+      background: var(--vinotinto);
+      color: var(--beige-light);
+      border: none;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+    .cart-btn:hover { background: var(--vinotinto-dark); }
+
+    /* Pill Buttons */
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, background 0.2s, box-shadow 0.2s;
+    }
+    .btn-pill:hover { transform: translateY(-1px); }
+    .btn-light { background: var(--beige-light); color: var(--vinotinto); }
+    .btn-vinotinto { background: var(--vinotinto); color: var(--beige-light); }
+    .btn-gold { background: var(--dorado); color: #fff; }
+
+    /* Band 1: Hero Split (Canva PDF style) */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 82vh;
+      background: var(--beige);
+    }
+    .hero-left {
+      padding: 64px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--vinotinto);
+      font-weight: 600;
+    }
+    .hero-title {
+      font-size: clamp(3rem, 5.5vw, 4.8rem);
+      line-height: 0.98;
+      color: var(--vinotinto);
+    }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 440px;
+    }
+    .hero-right {
+      position: relative;
+      background: linear-gradient(145deg, #d7c3b4 0%, #c6ac99 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px;
+      overflow: hidden;
+    }
+    .hero-showcase-card {
+      background: var(--beige-light);
+      padding: 36px;
+      border-radius: 24px;
+      border: 1px solid rgba(197, 155, 56, 0.35);
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+    }
+    .hero-showcase-card img {
+      max-width: 280px;
+      margin: 0 auto 18px;
+    }
+    .hero-showcase-caption {
+      font-size: 0.85rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* Band 2: Nuestra Esencia (Vinotinto Full-Bleed) */
+    .band-vinotinto {
+      background: var(--vinotinto);
+      color: var(--beige-light);
+      padding: 88px 6%;
+    }
+    .esencia-grid {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .editorial-frame {
+      border-radius: 16px;
+      overflow: hidden;
+      background: rgba(250, 246, 242, 0.08);
+      border: 1px solid rgba(197, 155, 56, 0.35);
+      aspect-ratio: 3 / 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .editorial-frame.small { aspect-ratio: 4 / 5; }
+    .eyebrow-light {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--dorado);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .esencia-text h2 {
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .esencia-text p {
+      color: rgba(250, 246, 242, 0.88);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+
+    /* Band 3: Pilares con Estrella (Beige) */
+    .band-beige {
+      background: var(--beige);
+      padding: 88px 6%;
+    }
+    .pilares-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .pilar-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .pilar-item:last-child { border-bottom: none; }
+    .star-icon {
+      color: var(--vinotinto);
+      font-size: 1.35rem;
+      line-height: 1;
+      margin-top: 4px;
+    }
+    .pilar-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--vinotinto);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .pilar-title {
+      font-size: 1.55rem;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .pilar-photo {
+      border-radius: 20px;
+      background: var(--beige-light);
+      border: 1px solid rgba(197, 155, 56, 0.35);
+      aspect-ratio: 4 / 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    /* Band 4: Nuestros Rinconcitos (Mist Blue Band from PDF) */
+    .band-mist {
+      background: var(--mist);
+      padding: 80px 6%;
+    }
+    .section-header-center {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 42px;
+    }
+    .section-header-center h2 {
+      font-size: clamp(2rem, 3.5vw, 2.7rem);
+      margin-bottom: 8px;
+    }
+    .rinconcitos-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .rincon-card {
+      background: var(--beige-light);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(42, 30, 27, 0.08);
+    }
+    .rincon-visual {
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(160deg, #E8DDD3 0%, #D2BFA9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      color: var(--vinotinto);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+    }
+    .rincon-caption {
+      padding: 16px 18px;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Band 5: Catálogo (Vinotinto) */
+    .catalogo-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .catalogo-header h2 {
+      font-size: clamp(2.1rem, 3.5vw, 2.9rem);
+      letter-spacing: 0.02em;
+    }
+    .filtros {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .filtro-btn {
+      background: transparent;
+      border: 1px solid rgba(250, 246, 242, 0.35);
+      color: var(--beige-light);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filtro-btn.active, .filtro-btn:hover {
+      background: var(--beige-light);
+      color: var(--vinotinto);
+      border-color: var(--beige-light);
+    }
+    .productos-grid {
+      max-width: 1180px;
+      margin: 0 auto 44px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 22px;
+    }
+    .producto-card {
+      background: var(--beige-light);
+      color: var(--ink);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(197, 155, 56, 0.3);
+    }
+    .producto-img {
+      aspect-ratio: 4 / 4.2;
+      background: #EFE7DF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .producto-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .producto-placeholder {
+      padding: 20px;
+      text-align: center;
+      color: var(--vinotinto);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+    }
+    .cat-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(250, 246, 242, 0.92);
+      color: var(--vinotinto);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .producto-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+    .producto-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .producto-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .producto-price {
+      font-weight: 600;
+      color: var(--vinotinto);
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+    .producto-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      flex: 1;
+    }
+    .variant-select {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(111, 29, 43, 0.2);
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+    .producto-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .btn-sm {
+      padding: 9px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      transition: opacity 0.2s;
+    }
+    .btn-sm:hover { opacity: 0.9; }
+    .btn-add { background: var(--beige); color: var(--vinotinto); }
+    .btn-wa { background: var(--vinotinto); color: #fff; }
+
+    /* Band 6: Cómo funciona + Footer (Beige) */
+    .steps-grid {
+      max-width: 1040px;
+      margin: 0 auto 72px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .step-card {
+      background: var(--beige-light);
+      padding: 28px;
+      border-radius: 18px;
+      border: 1px solid rgba(197, 155, 56, 0.35);
+    }
+    .step-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      color: var(--dorado);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .step-card h3 {
+      font-size: 1.35rem;
+      color: var(--vinotinto);
+      margin-bottom: 8px;
+    }
+    .step-card p { font-size: 0.9rem; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 56px;
+      max-width: 1120px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .footer-logo { height: 76px; margin: 0 auto 14px; }
+    .footer-slogan {
+      font-size: 1.7rem;
+      color: var(--vinotinto);
+      margin-bottom: 36px;
+    }
+    .footer-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: left;
+      padding-bottom: 36px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-cols h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--vinotinto);
+      margin-bottom: 10px;
+    }
+    .footer-cols a { display: block; margin-bottom: 6px; }
+    .footer-cols a:hover { color: var(--vinotinto); }
+    .footer-bottom {
+      border-top: 1px solid var(--line);
+      padding: 20px 0 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(42, 30, 27, 0.5);
+      z-index: 60;
+      display: none;
+      justify-content: flex-end;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: 100%;
+      max-width: 400px;
+      background: var(--beige-light);
+      height: 100%;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .drawer-header h3 { font-size: 1.6rem; color: var(--vinotinto); }
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .cart-item-info h4 { font-size: 0.95rem; font-weight: 600; }
+    .cart-item-info p { font-size: 0.8rem; color: var(--muted); }
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: #fff;
+      cursor: pointer;
+    }
+    .drawer-footer {
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 48px 6%; }
+      .esencia-grid, .pilares-grid, .rinconcitos-grid, .steps-grid, .footer-cols {
+        grid-template-columns: 1fr;
+      }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="topbar">
+    <a href="#" class="brand-mini">
+      <img src="assets/logo.png" alt="Logo Venezuela en Alto" onerror="this.style.display='none'" />
+      <span id="nav-brand">Venezuela en Alto</span>
+    </a>
+    <div class="nav-links">
+      <a href="#esencia">Nuestra Esencia</a>
+      <a href="#rinconcitos">Rinconcitos</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como-comprar">Cómo Comprar</a>
+    </div>
+    <button class="cart-btn" onclick="toggleCart(true)">
+      <span>Mi Pedido</span>
+      <span id="cart-count">(0)</span>
+    </button>
+  </nav>
+
+  <!-- Banda 1: Hero Split -->
+  <header class="hero">
+    <div class="hero-left">
+      <span class="hero-eyebrow" id="hero-slogan">Tres dimensiones y un solo sentimiento</span>
+      <h1 class="hero-title" id="hero-brand">Venezuela en Alto</h1>
+      <p class="hero-sub">
+        Tienda online y vitrina digital de piezas artesanales, sublimación e impresión 3D inspiradas en la identidad venezolana contemporánea.
+      </p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px;">
+        <a href="#catalogo" class="btn-pill btn-vinotinto">Ver Catálogo</a>
+        <a href="#como-comprar" class="btn-pill btn-light">Hacer un Encargo</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-showcase-card">
+        <img src="assets/logo.png" alt="Venezuela en Alto" />
+        <p class="hero-showcase-caption">
+          Franelas Sublimadas · Crochet · Llaveros 3D · Agendas · Bisutería
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banda 2: Nuestra Esencia (Vinotinto) -->
+  <section id="esencia" class="band-vinotinto">
+    <div class="esencia-grid">
+      <div class="editorial-frame">
+        <span style="color:var(--dorado); font-size:2rem; margin-bottom:10px;">✦</span>
+        <p class="serif" style="font-size:1.5rem;">Impresión 3D &amp; Sublimación</p>
+        <p style="font-size:0.85rem; opacity:0.8; margin-top:8px;">Sube aquí una foto de tus piezas principales desde la carpeta Jono aventuras/Principal.</p>
+      </div>
+      <div class="esencia-text">
+        <p class="eyebrow-light">Nuestra Esencia</p>
+        <h2>Innovación digital y calidez hecha a mano</h2>
+        <p>
+          En Venezuela en Alto unimos la precisión de la impresión 3D y el diseño gráfico contemporáneo con el cuidado de lo artesanal: tejidos a crochet, bisutería y sublimación de alta calidad.
+        </p>
+        <p>
+          Cada pieza se produce por encargo, pensada para llevar un pedacito de nuestra tierra contigo en el día a día.
+        </p>
+      </div>
+      <div class="editorial-frame small">
+        <span style="color:var(--dorado); font-size:1.6rem; margin-bottom:10px;">✦</span>
+        <p class="serif" style="font-size:1.3rem;">Crochet &amp; Bisutería</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banda 3: Pilares (Beige) -->
+  <section class="band-beige">
+    <div class="pilares-grid">
+      <div>
+        <div class="pilar-item">
+          <span class="star-icon">✦</span>
+          <div>
+            <div class="pilar-label">Artesanal &amp; 3D</div>
+            <h3 class="pilar-title">Piezas únicas hechas por encargo</h3>
+          </div>
+        </div>
+        <div class="pilar-item">
+          <span class="star-icon">✦</span>
+          <div>
+            <div class="pilar-label">Identidad Cultural</div>
+            <h3 class="pilar-title">Inspirado en paisajes de Venezuela</h3>
+          </div>
+        </div>
+        <div class="pilar-item">
+          <span class="star-icon">✦</span>
+          <div>
+            <div class="pilar-label">Atención Directa</div>
+            <h3 class="pilar-title">Encargo rápido vía WhatsApp</h3>
+          </div>
+        </div>
+      </div>
+      <div class="pilar-photo">
+        <span style="color:var(--dorado); font-size:2rem; margin-bottom:12px;">✦</span>
+        <p class="serif" style="font-size:1.6rem; color:var(--vinotinto);">Detalles que cuentan historias</p>
+        <p style="font-size:0.88rem; margin-top:8px;">Fotografía vertical recomendada para mostrar texturas, hilos y acabados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banda 4: Nuestros Rinconcitos (Mist Blue) -->
+  <section id="rinconcitos" class="band-mist">
+    <div class="section-header-center">
+      <p class="hero-eyebrow" style="margin-bottom:8px;">Galería Visual</p>
+      <h2>Nuestros Rinconcitos</h2>
+      <p style="color:var(--muted); font-size:0.95rem;">
+        Paisajes y símbolos venezolanos que dan vida a nuestras colecciones.
+      </p>
+    </div>
+    <div class="rinconcitos-grid">
+      <div class="rincon-card">
+        <div class="rincon-visual">Teleférico de Caracas</div>
+        <div class="rincon-caption">El Ávila y nuestras montañas en diseños sublimados</div>
+      </div>
+      <div class="rincon-card">
+        <div class="rincon-visual">Médanos de Coro</div>
+        <div class="rincon-caption">Tonos arena y calidez artesanal en crochet y papel</div>
+      </div>
+      <div class="rincon-card">
+        <div class="rincon-visual">Puente sobre el Lago</div>
+        <div class="rincon-caption">Arquitectura e íconos convertidos en recuerdos 3D</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banda 5: Catálogo (Vinotinto) -->
+  <section id="catalogo" class="band-vinotinto">
+    <div class="catalogo-header">
+      <p class="eyebrow-light">Catálogo por Categorías</p>
+      <h2>Elige tu diseño favorito</h2>
+    </div>
+
+    <div class="filtros" id="filtros">
+      <button class="filtro-btn active" data-cat="Todos">Todos</button>
+      <button class="filtro-btn" data-cat="Franelas Sublimadas">Franelas Sublimadas</button>
+      <button class="filtro-btn" data-cat="Tejidos a Crochet">Tejidos a Crochet</button>
+      <button class="filtro-btn" data-cat="Llaveros 3D">Llaveros 3D</button>
+      <button class="filtro-btn" data-cat="Agendas">Agendas</button>
+      <button class="filtro-btn" data-cat="Accesorios">Accesorios</button>
+    </div>
+
+    <div class="productos-grid" id="productos-grid"></div>
+
+    <div style="text-align:center;">
+      <button class="btn-pill btn-light" onclick="toggleCart(true)">
+        Revisar mi pedido y enviar a WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- Banda 6: Cómo Funciona + Footer (Beige) -->
+  <section id="como-comprar" class="band-beige">
+    <div class="section-header-center">
+      <p class="hero-eyebrow" style="margin-bottom:8px;">Proceso de Compra</p>
+      <h2>¿Cómo hacer tu encargo?</h2>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Elige tu diseño</h3>
+        <p>Explora las 5 líneas de productos, selecciona tu talla o color favorito y agrégalo a tu pedido.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Pide por WhatsApp</h3>
+        <p>Con un clic se abrirá tu mensaje prellenado directo con nuestro equipo para confirmar disponibilidad.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>Coordina pago y envío</h3>
+        <p id="info-pago-envio">Aceptamos Pago Móvil, Zelle y Binance (USDT). Entregas en Caracas y envíos nacionales.</p>
+      </div>
+    </div>
+
+    <footer>
+      <img src="assets/logo.png" alt="Venezuela en Alto" class="footer-logo" onerror="this.style.display='none'" />
+      <p class="serif footer-slogan" id="footer-slogan">Tres dimensiones y un solo sentimiento.</p>
+
+      <div class="footer-cols">
+        <div>
+          <h4>Redes Sociales</h4>
+          <a id="link-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+          <a id="link-tk" href="#" target="_blank" rel="noopener">TikTok</a>
+          <a id="link-wa" href="#" target="_blank" rel="noopener">WhatsApp Business</a>
+        </div>
+        <div>
+          <h4>Líneas de Producto</h4>
+          <a href="#catalogo">Franelas Sublimadas</a>
+          <a href="#catalogo">Piezas Tejidas a Crochet</a>
+          <a href="#catalogo">Llaveros Impresos en 3D</a>
+          <a href="#catalogo">Agendas &amp; Bisutería</a>
+        </div>
+        <div>
+          <h4>Pagos y Envíos</h4>
+          <p id="footer-pagos">Pago Móvil, Zelle, Binance (USDT)</p>
+          <p id="footer-envios" style="margin-top:6px;">Caracas y envíos nacionales</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footer-autoria">Una idea original de Josemar Noguera</span>
+        <span>© <span id="year"></span> Venezuela en Alto. Todos los derechos reservados.</span>
+      </div>
+    </footer>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer">
+    <div class="drawer">
+      <div>
+        <div class="drawer-header">
+          <h3>Tu Pedido</h3>
+          <button class="close-btn" onclick="toggleCart(false)">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+      </div>
+      <div class="drawer-footer">
+        <div class="total-row">
+          <span>Total estimado</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="btn-pill btn-vinotinto" style="width:100%;" onclick="checkoutWhatsApp()">
+          Enviar pedido a WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const FALLBACK_CONFIG = {
+      marca: "Venezuela en Alto",
+      slogan: "Tres dimensiones y un solo sentimiento.",
+      whatsapp: "584120000000",
+      instagram: "https://instagram.com/",
+      tiktok: "https://tiktok.com/",
+      metodos_pago: "Pago Móvil, Zelle, Binance (USDT)",
+      envios: "Entregas en Caracas y envíos nacionales",
+      autoria: "Una idea original de Josemar Noguera"
+    };
+
+    const FALLBACK_PRODUCTS = [
+      { id: "franela-teleferico", nombre: "Franela Teleférico de Caracas", categoria: "Franelas Sublimadas", precio: 18, descripcion: "Algodón suave con sublimación de alta definición inspirada en el Ávila y el Teleférico.", variantes: "S, M, L, XL", imagen: "", disponible: true },
+      { id: "franela-medanos", nombre: "Franela Médanos de Coro", categoria: "Franelas Sublimadas", precio: 18, descripcion: "Diseño cálido en tonos arena que rinde homenaje a los Médanos de Falcón.", variantes: "S, M, L, XL", imagen: "", disponible: true },
+      { id: "crochet-cintillo", nombre: "Cintillo Tejido a Crochet", categoria: "Tejidos a Crochet", precio: 10, descripcion: "Pieza artesanal tejida a mano en hilo de algodón.", variantes: "Beige, Vinotinto, Dorado", imagen: "", disponible: true },
+      { id: "llavero-3d", nombre: "Llavero Mapa de Venezuela 3D", categoria: "Llaveros 3D", precio: 6, descripcion: "Impreso en 3D con relieve de las 8 estrellas.", variantes: "Dorado, Vinotinto", imagen: "", disponible: true },
+      { id: "agenda-puente", nombre: "Agenda Puente sobre el Lago", categoria: "Agendas", precio: 15, descripcion: "Tapa dura laminada con motivos venezolanos.", variantes: "Rayada, Punteada", imagen: "", disponible: true },
+      { id: "zarcillos-dorados", nombre: "Zarcillos Artesanales Dorados", categoria: "Accesorios", precio: 12, descripcion: "Bisutería hecha a mano estilo boho chic.", variantes: "Única", imagen: "", disponible: true }
+    ];
+
+    let siteConfig = { ...FALLBACK_CONFIG };
+    let allProducts = [...FALLBACK_PRODUCTS];
+    let currentCategory = "Todos";
+    let cart = JSON.parse(localStorage.getItem("vea_cart") || "[]");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    async function loadStoreData() {
+      try {
+        const [cfgRes, prodRes] = await Promise.all([
+          fetch("data/config.json"),
+          fetch("data/productos.json")
+        ]);
+        if (cfgRes.ok) {
+          siteConfig = await cfgRes.json();
+          applyConfig();
+        }
+        if (prodRes.ok) {
+          const data = await prodRes.json();
+          if (Array.isArray(data.productos)) {
+            allProducts = data.productos.filter(p => p.disponible !== false);
+          }
+        }
+      } catch (e) {
+        console.info("Usando datos de respaldo locales.");
+      }
+      renderProducts();
+      renderCart();
+    }
+
+    function applyConfig() {
+      document.getElementById("nav-brand").textContent = siteConfig.marca;
+      document.getElementById("hero-brand").textContent = siteConfig.marca;
+      document.getElementById("hero-slogan").textContent = siteConfig.slogan;
+      document.getElementById("footer-slogan").textContent = siteConfig.slogan;
+      document.getElementById("footer-pagos").textContent = siteConfig.metodos_pago;
+      document.getElementById("footer-envios").textContent = siteConfig.envios;
+      document.getElementById("footer-autoria").textContent = siteConfig.autoria;
+      document.getElementById("info-pago-envio").textContent = `${siteConfig.metodos_pago}. ${siteConfig.envios}.`;
+      document.getElementById("link-ig").href = siteConfig.instagram || "#";
+      document.getElementById("link-tk").href = siteConfig.tiktok || "#";
+      document.getElementById("link-wa").href = `https://wa.me/${siteConfig.whatsapp}`;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productos-grid");
+      const filtered = currentCategory === "Todos"
+        ? allProducts
+        : allProducts.filter(p => p.categoria === currentCategory);
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; opacity:0.8;">No hay productos en esta categoría por ahora.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const variants = (p.variantes || "").split(",").map(v => v.trim()).filter(Boolean);
+        const variantHtml = variants.length
+          ? `<select class="variant-select" id="var-${p.id}">${variants.map(v => `<option value="${v}">${v}</option>`).join("")}</select>`
+          : "";
+        const imgHtml = p.imagen
+          ? `<img src="${p.imagen}" alt="${p.nombre}" loading="lazy" />`
+          : `<div class="producto-placeholder">${p.nombre}</div>`;
+
+        return `
+          <article class="producto-card">
+            <div class="producto-img">
+              <span class="cat-tag">${p.categoria}</span>
+              ${imgHtml}
+            </div>
+            <div class="producto-body">
+              <div class="producto-title-row">
+                <h3 class="producto-title">${p.nombre}</h3>
+                <span class="producto-price">$${Number(p.precio).toFixed(2)}</span>
+              </div>
+              <p class="producto-desc">${p.descripcion}</p>
+              ${variantHtml}
+              <div class="producto-actions">
+                <button class="btn-sm btn-add" onclick="addToCart('${p.id}')">+ Carrito</button>
+                <button class="btn-sm btn-wa" onclick="directWhatsApp('${p.id}')">Pedir ya</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function getSelectedVariant(id) {
+      const el = document.getElementById(`var-${id}`);
+      return el ? el.value : "";
+    }
+
+    function addToCart(id) {
+      const prod = allProducts.find(p => p.id === id);
+      if (!prod) return;
+      const variante = getSelectedVariant(id);
+      const key = `${id}__${variante}`;
+      const existing = cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ key, id, nombre: prod.nombre, precio: Number(prod.precio), variante, qty: 1 });
+      }
+      saveCart();
+      renderCart();
+      toggleCart(true);
+    }
+
+    function updateQty(key, delta) {
+      const idx = cart.findIndex(i => i.key === key);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+      renderCart();
+    }
+
+    function saveCart() {
+      localStorage.setItem("vea_cart", JSON.stringify(cart));
+    }
+
+    function renderCart() {
+      const count = cart.reduce((acc, i) => acc + i.qty, 0);
+      document.getElementById("cart-count").textContent = `(${count})`;
+      const container = document.getElementById("cart-items");
+      if (!cart.length) {
+        container.innerHTML = `<p style="color:var(--muted); font-size:0.9rem;">Tu pedido está vacío. Agrega tus piezas favoritas del catálogo.</p>`;
+        document.getElementById("cart-total").textContent = "$0.00";
+        return;
+      }
+      let total = 0;
+      container.innerHTML = cart.map(item => {
+        total += item.precio * item.qty;
+        return `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <h4>${item.nombre}</h4>
+              <p>${item.variante ? `Opción: ${item.variante} · ` : ""}$${item.precio.toFixed(2)} c/u</p>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" onclick="updateQty('${item.key}', -1)">-</button>
+              <span>${item.qty}</span>
+              <button class="qty-btn" onclick="updateQty('${item.key}', 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+      document.getElementById("cart-total").textContent = `$${total.toFixed(2)}`;
+    }
+
+    function toggleCart(open) {
+      document.getElementById("cart-drawer").classList.toggle("open", open);
+    }
+
+    function directWhatsApp(id) {
+      const prod = allProducts.find(p => p.id === id);
+      if (!prod) return;
+      const variante = getSelectedVariant(id);
+      const varTxt = variante ? ` (Opción: ${variante})` : "";
+      const msg = `Hola ${siteConfig.marca}, quiero encargar: ${prod.nombre}${varTxt} - $${Number(prod.precio).toFixed(2)}.`;
+      window.open(`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function checkoutWhatsApp() {
+      if (!cart.length) return;
+      const lines = cart.map(i => `• ${i.qty}x ${i.nombre}${i.variante ? ` (${i.variante})` : ""} — $${(i.precio * i.qty).toFixed(2)}`);
+      const total = cart.reduce((acc, i) => acc + i.precio * i.qty, 0);
+      const msg = `Hola ${siteConfig.marca}, quiero hacer este encargo:
+
+${lines.join("
+")}
+
+Total estimado: $${total.toFixed(2)}
+Método de pago preferido: `;
+      window.open(`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    document.getElementById("filtros").addEventListener("click", (e) => {
+      if (!e.target.classList.contains("filtro-btn")) return;
+      document.querySelectorAll(".filtro-btn").forEach(b => b.classList.remove("active"));
+      e.target.classList.add("active");
+      currentCategory = e.target.dataset.cat;
+      renderProducts();
+    });
+
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+
+    loadStoreData();
+  </script>
+</body>
+</html>

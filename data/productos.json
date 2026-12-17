@@ -1,0 +1,64 @@
+{
+  "productos": [
+    {
+      "id": "franela-teleferico",
+      "nombre": "Franela Teleférico de Caracas",
+      "categoria": "Franelas Sublimadas",
+      "precio": 18,
+      "descripcion": "Algodón suave con sublimación de alta definición inspirada en el Ávila y el Teleférico.",
+      "variantes": "S, M, L, XL",
+      "imagen": "",
+      "disponible": true
+    },
+    {
+      "id": "franela-medanos",
+      "nombre": "Franela Médanos de Coro",
+      "categoria": "Franelas Sublimadas",
+      "precio": 18,
+      "descripcion": "Diseño cálido en tonos arena que rinde homenaje a los Médanos de Falcón.",
+      "variantes": "S, M, L, XL",
+      "imagen": "",
+      "disponible": true
+    },
+    {
+      "id": "crochet-cintillo-avila",
+      "nombre": "Cintillo Tejido a Crochet",
+      "categoria": "Tejidos a Crochet",
+      "precio": 10,
+      "descripcion": "Pieza artesanal tejida a mano en hilo de algodón en tonos beige, vinotinto o dorado.",
+      "variantes": "Beige, Vinotinto, Dorado",
+      "imagen": "",
+      "disponible": true
+    },
+    {
+      "id": "llavero-3d-venezuela",
+      "nombre": "Llavero Mapa de Venezuela 3D",
+      "categoria": "Llaveros 3D",
+      "precio": 6,
+      "descripcion": "Impreso en 3D con relieve de las 8 estrellas y acabado dorado o vinotinto.",
+      "variantes": "Dorado, Vinotinto",
+      "imagen": "",
+      "disponible": true
+    },
+    {
+      "id": "agenda-puente-lago",
+      "nombre": "Agenda Puente sobre el Lago",
+      "categoria": "Agendas",
+      "precio": 15,
+      "descripcion": "Tapa dura laminada con motivos culturales venezolanos, 100 hojas punteadas o rayadas.",
+      "variantes": "Rayada, Punteada",
+      "imagen": "",
+      "disponible": true
+    },
+    {
+      "id": "zarcillos-artesanales",
+      "nombre": "Zarcillos Artesanales Dorados",
+      "categoria": "Accesorios",
+      "precio": 12,
+      "descripcion": "Bisutería hecha a mano con detalles dorados y tejido sutil estilo boho chic.",
+      "variantes": "Única",
+      "imagen": "",
+      "disponible": true
+    }
+  ]
+}

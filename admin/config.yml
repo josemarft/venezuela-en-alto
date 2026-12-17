@@ -1,0 +1,50 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: es
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "tienda"
+    label: "Tienda Venezuela en Alto"
+    files:
+      - label: "Catálogo de Productos"
+        name: "productos"
+        file: "data/productos.json"
+        fields:
+          - label: "Productos"
+            name: "productos"
+            widget: "list"
+            summary: "{{fields.nombre}} — ${{fields.precio}} ({{fields.categoria}})"
+            fields:
+              - { label: "ID único (ej. franela-avila)", name: "id", widget: "string" }
+              - { label: "Nombre del producto", name: "nombre", widget: "string" }
+              - label: "Categoría"
+                name: "categoria"
+                widget: "select"
+                options:
+                  - "Franelas Sublimadas"
+                  - "Tejidos a Crochet"
+                  - "Llaveros 3D"
+                  - "Agendas"
+                  - "Accesorios"
+              - { label: "Precio (USD)", name: "precio", widget: "number", value_type: "float", min: 0 }
+              - { label: "Descripción breve", name: "descripcion", widget: "text" }
+              - { label: "Opciones / Tallas (separadas por coma)", name: "variantes", widget: "string", required: false, hint: "Ej: S, M, L, XL o Dorado, Vinotinto" }
+              - { label: "Foto del producto", name: "imagen", widget: "image", required: false }
+              - { label: "Disponible para encargo", name: "disponible", widget: "boolean", default: true }
+
+      - label: "Configuración de la Marca y WhatsApp"
+        name: "config"
+        file: "data/config.json"
+        fields:
+          - { label: "Nombre de la marca", name: "marca", widget: "string" }
+          - { label: "Slogan", name: "slogan", widget: "string" }
+          - { label: "Número de WhatsApp (con código de país, sin +)", name: "whatsapp", widget: "string", hint: "Ejemplo: 584121234567" }
+          - { label: "Enlace Instagram", name: "instagram", widget: "string" }
+          - { label: "Enlace TikTok", name: "tiktok", widget: "string" }
+          - { label: "Métodos de pago aceptados", name: "metodos_pago", widget: "string" }
+          - { label: "Información de envíos", name: "envios", widget: "string" }
+          - { label: "Nota de autoría", name: "autoria", widget: "string" }
